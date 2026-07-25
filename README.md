@@ -2,7 +2,7 @@
 
 # Hi, I'm Chirag Kansal 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=6E7681&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;Co-founder+%40+Zevvy;Building+%40+Rover;B.Tech+CSE+%40+PEC+Chandigarh)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=6E7681&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;Co-founder+%40+Zevvy;B.Tech+CSE+%40+PEC+Chandigarh)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/chirag-kansal-b4bab41b0)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/chiragwastaken)
