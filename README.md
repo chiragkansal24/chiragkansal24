@@ -17,7 +17,6 @@
 - 🎓 B.Tech Computer Science & Engineering — Class of 2028, Punjab Engineering College (PEC), Chandigarh
 - 💻 Full-stack developer working across the MERN / Next.js stack
 - 🚀 Co-founder of **Zevvy** — an EV route planning app
-- 🎨 Running **Rover** — a design & web development studio
 
 <br>
 
